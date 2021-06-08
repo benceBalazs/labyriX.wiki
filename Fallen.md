@@ -1,4 +1,4 @@
-# Fallen
+# Details zu den Fallen
 
 Über das gesamte Spielbrett sind Fallen verteilt. Diese werden nach einer prozentuellen Wahrscheinlichkeit ausgelöst. Das bedeutet, nur weil der Spieler der sich gerade vor mir befindet keine Falle auslöst, kann bei mir trotzdem eine auf dem gleichen Feld eine Falle auftreten und umgekehrt. 
 
