@@ -6,6 +6,8 @@ In unserem Spiel gibt es auch die Möglichkeit einen Cheat einzusetzen, hierbei 
 
 Das Spielbrett ist so aufgebaut, dass die Spieler die Möglichkeit haben zwischen mehreren Wegen zu wählen um ans Ziel zu kommen. Nach jedem Zug wird den jeweiligen Spieler angezeigt wie viele Felder er/sie noch zu bewältigen hat um das Ziel zu erreichen. Hierbei kann es zu Verzögerungen kommen falls jemand sich bei einer Abzweigung für den längeren Weg entscheidet. Zugleich kann der Spieler durch das wählen der "richtigen" Abzweigung aber auch einen Vorteil gegenüber anderen erlangen. Damit der Spieler sich bewegen kann ist anfangs zu würfeln. 
 
+# GOOD LUCK!!!
+
 
 
 
