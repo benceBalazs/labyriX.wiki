@@ -1,4 +1,4 @@
-# Screens
+# Die verschiedenen Screens
 
 Die von uns erstellten Screen unterteilen sich in acht verschiedene Bereiche, wobei jeder seine eigene Funktion hat um den Spieler optimal durch das Spiel zu leiten. 
 
