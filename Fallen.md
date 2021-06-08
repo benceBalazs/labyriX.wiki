@@ -6,4 +6,6 @@ Die Fallen variieren nicht nur für das "jetzige" Spiel sondern werden auch für
 
 Gewisse Fallen können durch das einbauen von einem Sensor bewältigt werden. Sollte nun eine gewisse Falle ausgelöst werden muss unter andere das Smartphone geschüttelt werden um die ausgelöste Falle wieder zu deaktivieren.
 
-Das Spiel beinhaltet jedoch auch andere Fallen, die anders bewältigt werden müssen. **Lässt euch überraschen**
+Das Spiel beinhaltet jedoch auch andere Fallen, die anders bewältigt werden müssen.
+
+ **Lässt euch überraschen**
