@@ -1,4 +1,4 @@
-# Spielbrett
+# Details zum Spielbrett
 
 Der Spieler sieht zu jeder Zeit wo er oder sie sich auf dem Spielbrett befindet und kann die von ihm oder ihr gewählten Spielfigur beliebig, mit mehreren Verzweigungen über das gesamte Spielbrett bewegen. 
 
