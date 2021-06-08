@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home] (https://github.com/benceBalazs/labyriX/wiki/Home)
+* [Home](https://github.com/benceBalazs/labyriX/wiki/Home)
 
 **Details zu unserem Spiel**
 
